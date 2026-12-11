@@ -5,14 +5,5 @@
     "pages/api/run-single-market.js": { "maxDuration": 60 },
     "pages/api/send-briefing-now.js": { "maxDuration": 60 }
   },
-  "crons": [
-    {
-      "path": "/api/auto-brief?batch=a",
-      "schedule": "0 0 * * *"
-    },
-    {
-      "path": "/api/auto-brief?batch=b",
-      "schedule": "10 0 * * *"
-    }
-  ]
+  "crons": []
 }
